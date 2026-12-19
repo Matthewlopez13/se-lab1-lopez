@@ -16,3 +16,11 @@ Python 3.12.5
 07f806f999227108933c2e30515b26eecc1fda74
 x64
 ```
+
+## Reflection
+1. **What did the AI get right, and what did it get wrong or leave out?**
+   The AI got the basic average formula (`sum(grades) / len(grades)`) right for normal lists of numbers. However, it left out a check for an empty list, which caused a `ZeroDivisionError` when `average([])` was called.
+2. **Why should you write tests before trusting AI-generated code?**
+   Writing tests first forces you to check edge cases and lab rules before assuming the code works. Even simple AI-generated functions can fail on unexpected inputs like empty lists.
+3. **Why does it matter that your commits show your real name and email?**
+   Showing your real name and email links your commits to your GitHub account, which gives you proper credit for your work. It also keeps a clear, honest record of who wrote each change in team projects.
